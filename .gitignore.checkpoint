@@ -1,0 +1,14 @@
+
+# Implementation checkpoint: environments, secrets and large generated artifacts
+.venv/
+.env
+.env.*
+!.env.example
+.cache/
+Data/inputs/*.parquet
+Data/inputs/*quarantined*.json
+Data/inputs/*reviewer_inputs*.jsonl
+Data/inputs/*ratings*.jsonl
+models/*.joblib
+results/*executed*.ipynb
+.ipynb_checkpoints/

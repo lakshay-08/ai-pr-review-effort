@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Review rating cache record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pr_id",
+    "input_hash",
+    "model",
+    "prompt_version",
+    "intent_alignment",
+    "quality_risk",
+    "over_engineering",
+    "explanation"
+  ],
+  "properties": {
+    "pr_id": {
+      "type": "integer"
+    },
+    "input_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_version": {
+      "const": "reviewer-v1"
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent_alignment": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "quality_risk": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "over_engineering": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    }
+  }
+}

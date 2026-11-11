@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "notebook.ipynb": "040e684056846cd2ee91b9e5c96272207ef860c9c51b9b5aa8ea216926b40451",
+    "Data/dataset.csv": "5c83d82710bd719634f0734a7f73a914268f7360ad855bddbabb9b56f99be5e8",
+    "Documentation/CSE_572.pdf": "d8b95bb74b4ef4bbca0819302a201ee3b8d3dda377699b92fbfa374ac7215f93",
+    "README.md": "67bd004a95683e4ffd609592b7486d9112fb4eb2c258174d444986c04950b75d",
+    ".gitignore": "bc931a3a6281dc3f15aa643c21c1419a2b36b91c356cc6d8d23e6947e76bb94e",
+    "LICENSE": "65ac98aa324ad01c842dd5ad211353539098ba471028c564ed9b53a2b99aea2a"
+  },
+  "all_unchanged": true
+}

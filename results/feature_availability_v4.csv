@@ -1,0 +1,7 @@
+feature,availability,risk
+agent,Source agent identity; observable in principle,agent-balanced selected cohort
+lines_added_pre,Supplied inferred pre-review window,outcome-dependent window; inferred commit timing
+lines_deleted_pre,Supplied inferred pre-review window,outcome-dependent window; inferred commit timing
+files_changed_pre,Supplied inferred pre-review window,outcome-dependent window; inferred commit timing
+n_commits_pre,Supplied inferred pre-review window,outcome-dependent window; inferred commit timing
+desc_length,Final description,possible post-review edits

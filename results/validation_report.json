@@ -1,0 +1,30 @@
+{
+  "validated_execution": "results/review_effort_modeling_executed_v4.ipynb",
+  "config": "results/config_v4.json",
+  "clean_kernel_execution_passed": true,
+  "exact_reproduction_between_runs": [
+    "v3",
+    "v4"
+  ],
+  "source_hashes_unchanged": true,
+  "original_notebook_executed": false,
+  "source_columns_preserved": true,
+  "held_out_prediction_fields_all_blank": true,
+  "baseline_model_input_allowlist_verified": true,
+  "dependency_check": "pip check: No broken requirements found",
+  "optional_validation_checks": [
+    "unapproved snapshots rejected",
+    "missing cache fields rejected",
+    "malformed/out-of-range ratings rejected"
+  ],
+  "llm_generation_performed": false,
+  "final_test_evaluated": false,
+  "public_input_coverage": {
+    "final_text_prs": 1139,
+    "commit_metadata_prs": 1139,
+    "commit_records": 4651,
+    "approved_common_snapshot_prs": 0
+  },
+  "measured_first_run_seconds": 85.7,
+  "measured_cached_final_run_seconds": 4.42
+}
